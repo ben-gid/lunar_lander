@@ -1,0 +1,9 @@
+gymnasium==1.2.3
+keras==3.13.1
+keras_nightly==3.14.0.dev2026012304
+matplotlib==3.10.8
+numpy==2.4.1
+pandas==3.0.0
+Pillow==12.1.0
+PyVirtualDisplay==3.0
+tf_nightly==2.21.0.dev20260122
